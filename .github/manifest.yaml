@@ -48,17 +48,17 @@ ci:
           committed_at: "2026-07-10T00:00:00Z"
           committed_by: seed
     staging:
-      sha: afefb54aed05daf600cb0a5006e4c72583fafe22
-      version: v0.1.0-rc.1
-      committed_at: "2026-12-28T15:23:47Z"
+      sha: 2dbaf92a1560c37994ee26c30b5fccef7d679260
+      version: v0.1.0-rc.2
+      committed_at: "2026-12-28T15:52:21Z"
       committed_by: joshua-temple
       deploys:
         app:
-          sha: afefb54aed05daf600cb0a5006e4c72583fafe22
-          deployed_at: "2026-12-28T15:23:47Z"
+          sha: 2dbaf92a1560c37994ee26c30b5fccef7d679260
+          deployed_at: "2026-12-28T15:52:21Z"
           deployed_by: joshua-temple
       builds:
         build:
-          sha: afefb54aed05daf600cb0a5006e4c72583fafe22
-          artifact_id: app-afefb54aed05daf600cb0a5006e4c72583fafe22
-          successful_sha: afefb54aed05daf600cb0a5006e4c72583fafe22
+          sha: 2dbaf92a1560c37994ee26c30b5fccef7d679260
+          artifact_id: app-2dbaf92a1560c37994ee26c30b5fccef7d679260
+          successful_sha: 2dbaf92a1560c37994ee26c30b5fccef7d679260
